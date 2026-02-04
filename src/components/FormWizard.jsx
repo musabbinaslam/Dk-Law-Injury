@@ -229,8 +229,8 @@ const FormWizard = () => {
                     transition={{ duration: 0.6 }}
                     className="form-header"
                 >
-                    <h2 className="form-header-title">Verifique Si Califica</h2>
-                    <p className="form-header-subtitle">Responda algunas preguntas rápidas para ver si es elegible para compensación</p>
+                    <h2 className="form-header-title">Complete Este Formulario</h2>
+                    <p className="form-header-subtitle">Responda algunas preguntas rápidas para que podamos contactarlo</p>
                 </motion.div>
 
                 <motion.div

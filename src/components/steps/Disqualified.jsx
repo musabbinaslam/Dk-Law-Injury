@@ -28,7 +28,7 @@ const Disqualified = ({ onReset }) => {
                     transition={{ delay: 0.3 }}
                     style={{ color: 'var(--color-text-secondary)' }}
                 >
-                    No Califica En Este Momento
+                    Gracias Por Su Información
                 </motion.h2>
 
                 <motion.p
@@ -41,9 +41,9 @@ const Disqualified = ({ onReset }) => {
                         fontSize: '1.1rem'
                     }}
                 >
-                    Según sus respuestas, es posible que no califique para un reclamo en este momento.
-                    Sin embargo, cada caso es único. Le recomendamos que nos contacte directamente
-                    para discutir su situación.
+                    Según sus respuestas, puede que no sea posible continuar en este momento.
+                    Sin embargo, cada situación es diferente. Si tiene preguntas, puede contactarnos
+                    para obtener más información.
                 </motion.p>
 
                 <motion.div
@@ -65,7 +65,7 @@ const Disqualified = ({ onReset }) => {
                         ¿Aún Tiene Preguntas?
                     </h3>
                     <p style={{ marginBottom: 'var(--spacing-sm)' }}>
-                        Llámenos para una consulta gratuita:
+                        Llámenos para más información:
                     </p>
                     <a
                         href="tel:323-676-0909"

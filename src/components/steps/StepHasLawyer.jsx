@@ -8,7 +8,7 @@ const StepHasLawyer = ({ value, onNext, onBack }) => {
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
             >
-                ¿Ya tiene un abogado o pago por este accidente?
+                ¿Ya tiene representación legal o ha recibido pago por este accidente?
             </motion.h3>
 
             <motion.p
